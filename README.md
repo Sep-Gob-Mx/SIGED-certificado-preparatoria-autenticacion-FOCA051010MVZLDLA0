@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-FOCA051010MVZLDLA0
+FOCA051010MVZLDLA0
